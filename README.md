@@ -1,4 +1,4 @@
-# Ciao, sono beffa 👋
+# Ciao, sono beffa 
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/beffa0/beffa0/output/github-snake-dark.svg" />
